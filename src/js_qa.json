@@ -1,0 +1,95 @@
+[
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a high-level, interpreted programming language primarily used for creating interactive web pages. It is a core technology of the World Wide Web, alongside HTML and CSS."
+  },
+  {
+    "question": "What are the different data types in JavaScript?",
+    "answer": "JavaScript has eight data types: Number, BigInt, String, Boolean, Null, Undefined, Symbol, and Object. The first seven are primitive types, and Object is the non-primitive (reference) type."
+  },
+  {
+    "question": "What is the difference between `null` and `undefined`?",
+    "answer": "`undefined` means a variable has been declared but not assigned a value. `null` is an assignment value representing no value or an empty object reference. `typeof null` returns 'object' (a historical bug), while `typeof undefined` returns 'undefined'."
+  },
+  {
+    "question": "What is hoisting in JavaScript?",
+    "answer": "Hoisting is a behavior where variable and function declarations are moved to the top of their containing scope during compilation. `var` declarations are hoisted but initialized with `undefined`; `let` and `const` are hoisted but not initialized (temporal dead zone). Function declarations are hoisted completely."
+  },
+  {
+    "question": "What is the difference between `==` and `===`?",
+    "answer": "`==` is the abstract equality operator that performs type coercion if the operands are of different types. `===` is the strict equality operator that checks both value and type without coercion. It is generally recommended to use `===`."
+  },
+  {
+    "question": "What is a closure?",
+    "answer": "A closure is a function that retains access to its lexical scope even when the function is executed outside that scope. It allows private variables and data encapsulation."
+  },
+  {
+    "question": "What is the `this` keyword in JavaScript?",
+    "answer": "`this` refers to the context in which a function is called. Its value depends on how the function is invoked: in a method, it refers to the object; in a regular function, it refers to the global object (or `undefined` in strict mode); in an event listener, it refers to the target element; and in arrow functions, it is lexically bound to the enclosing context."
+  },
+  {
+    "question": "What is an arrow function?",
+    "answer": "Arrow functions are a shorter syntax for writing function expressions using `=>`. They do not have their own `this`, `arguments`, `super`, or `new.target`. They are always anonymous and are best used for non-method functions."
+  },
+  {
+    "question": "What are promises in JavaScript?",
+    "answer": "Promises are objects that represent the eventual completion (or failure) of an asynchronous operation. They have three states: pending, fulfilled, and rejected. They are used with `then()`, `catch()`, and `finally()` to handle asynchronous results."
+  },
+  {
+    "question": "What is the event loop?",
+    "answer": "The event loop is a mechanism that handles asynchronous callbacks in JavaScript. It continuously checks the call stack and the task queue. When the call stack is empty, it takes the first task from the queue and pushes it onto the stack, allowing non-blocking I/O operations."
+  },
+  {
+    "question": "What is the difference between `let`, `const`, and `var`?",
+    "answer": "`var` is function-scoped and hoisted, `let` and `const` are block-scoped and not initialized until declaration (TDZ). `const` cannot be reassigned after declaration, while `let` can. `var` allows redeclaration, `let` and `const` do not."
+  },
+  {
+    "question": "What is destructuring assignment?",
+    "answer": "Destructuring is a syntax that allows unpacking values from arrays or properties from objects into distinct variables. Example: `const [a, b] = [1, 2]` or `const { name, age } = person`."
+  },
+  {
+    "question": "What are template literals?",
+    "answer": "Template literals are string literals allowing embedded expressions using backticks (`` ` ``). They support multi-line strings and interpolation with `${expression}`. They can also be used with tagged templates for custom string processing."
+  },
+  {
+    "question": "What is the spread operator?",
+    "answer": "The spread operator (`...`) allows an iterable (like an array or object) to be expanded in places where zero or more arguments (for function calls) or elements (for array literals) are expected. It is also used to copy or merge objects and arrays."
+  },
+  {
+    "question": "What is a callback function?",
+    "answer": "A callback is a function passed as an argument to another function, which is then invoked inside the outer function to complete some action. Callbacks are used for asynchronous operations like event handlers, timers, and AJAX requests."
+  },
+  {
+    "question": "What is the `map()` method in arrays?",
+    "answer": "`map()` is an array method that creates a new array populated with the results of calling a provided function on every element in the calling array. It does not mutate the original array."
+  },
+  {
+    "question": "What is the difference between `forEach()` and `map()`?",
+    "answer": "`forEach()` executes a provided function once for each array element but does not return a new array (it returns `undefined`). `map()` also executes a function for each element but returns a new array with the transformed values."
+  },
+  {
+    "question": "What is the `reduce()` method?",
+    "answer": "`reduce()` executes a reducer function on each element of the array, resulting in a single output value. It takes an accumulator and the current value, and optionally an initial value. Example: summing numbers."
+  },
+  {
+    "question": "What is the `typeof` operator used for?",
+    "answer": "`typeof` returns a string indicating the type of the unevaluated operand. It works for primitive types (`number`, `string`, `boolean`, `undefined`, `symbol`, `bigint`) and also returns `'object'` for objects and `null`, and `'function'` for functions."
+  },
+  {
+    "question": "What is the difference between synchronous and asynchronous code?",
+    "answer": "Synchronous code executes sequentially, blocking further execution until the current operation completes. Asynchronous code allows operations to run in the background without blocking, using callbacks, promises, or async/await, improving responsiveness."
+  },
+  {
+    "question": "What is `async/await`?",
+    "answer": "`async/await` is syntactic sugar built on promises. An `async` function always returns a promise. The `await` keyword pauses the execution of the function until the promise resolves, making asynchronous code look and behave like synchronous code."
+  },
+  {
+    "question": "What is the `fetch()` API?",
+    "answer": "`fetch()` is a modern, promise-based API for making HTTP requests. It returns a promise that resolves to the Response object representing the response to the request. It is supported in all modern browsers and replaces older `XMLHttpRequest`."
+  },
+  {
+    "question": "What are modules in JavaScript?",
+    "answer": "Modules are a way to organize and encapsulate code into separate files, each with its own scope. ES6 introduced `import` and `export` statements to share functions, objects, or values between modules. They help in maintaining and reusing code."
+  }
+
+]

@@ -1,0 +1,86 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+  color: black;
+  font-family: monospace;
+}
+.bar_span{
+    width: 90%;
+    
+    display: flex;
+    
+
+}
+.prog_bar{
+    border: 2px solid rgba(128, 128, 128, 0.53);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    height: 30px;
+}
+
+.bar{
+    background-color: rgb(199, 198, 198);
+    width: 25%;
+    border-radius: 5px;
+}
+.bar_span span{
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+}
+.info{
+    display: flex;
+    align-items: center;
+    margin-right: 5px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    margin-top: 10px;
+    border: 2px solid rgba(128, 128, 128, 0.432);
+    border-radius: 10px;
+    height: 75vh;
+    padding: 3px;
+}
+.dis{
+    height:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: larger;
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.372);
+    text-align: center;
+    border-radius: 10px;
+}
+.ctl{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr ;
+    background-color: rgba(128, 128, 128, 0.372);
+    margin-top: 3px;
+    padding: 0 10px;
+    width: 100%;
+    border-radius: 10px;
+    gap: 10px;
+    
+}
+.ctl button{
+    font-size: larger;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
