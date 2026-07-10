@@ -4,6 +4,9 @@ A simple flashcard app built with React to help test JavaScript knowledge. Users
 
 Built as part of the [roadmap.sh Flash Cards project](https://roadmap.sh/projects/flash-cards).
 
+## Demo
+![Flash Cards Demo](./src/assets/flash_card_demo.gif)
+
 ## Features
 
 - Pre-defined flashcards with JavaScript questions and answers
@@ -27,8 +30,8 @@ Built as part of the [roadmap.sh Flash Cards project](https://roadmap.sh/project
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Salah-T480/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/Salah-T480/flash-cards.git
+   cd flash-cards
    ```
 
 2. Install dependencies
